@@ -1,0 +1,21 @@
+# virtualenv
+nhl_wiki_agg/
+venv/
+.venv/
+
+# python
+__pycache__/
+*.py[cod]
+
+# secrets / local config — .env.example is the committed template
+.env
+
+# scratch
+scratch.txt
+
+# per-team output from players_by_team.py (all_players.csv is committed as a sample)
+/*.csv
+!/all_players.csv
+
+# macos
+.DS_Store

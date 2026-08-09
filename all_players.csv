@@ -1,0 +1,860 @@
+Team,Number,Name,Position
+Boston Bruins,45,Jonathan Aspirot,D
+Boston Bruins,–,Will Borgen,D
+Boston Bruins,–,Connor Clifton,D
+Boston Bruins,80,Michael DiPietro,G
+Boston Bruins,81,Mikey Eyssimont,LW
+Boston Bruins,–,Brendan Gaunce,C
+Boston Bruins,39,Morgan Geekie,RW
+Boston Bruins,44,James Hagens,C/LW
+Boston Bruins,43,Jordan Harris,D
+Boston Bruins,84,Tanner Jeannot,LW
+Boston Bruins,20,Henri Jokiharju,D
+Boston Bruins,47,Mark Kastelic,C/RW
+Boston Bruins,92,Marat Khusnutdinov,C/RW
+Boston Bruins,52,Sean Kuraly,C
+Boston Bruins,28,Elias Lindholm,C
+Boston Bruins,27,Hampus Lindholm(A),D
+Boston Bruins,6,Mason Lohrei,D
+Boston Bruins,73,Charlie McAvoy(A),D
+Boston Bruins,93,Fraser Minten,C
+Boston Bruins,11,Casey Mittelstadt,C/LW
+Boston Bruins,88,David Pastrnak(A),RW
+Boston Bruins,–,JJ Peterka,LW
+Boston Bruins,75,Lukas Reichel,LW
+Boston Bruins,21,Alex Steeves,LW
+Boston Bruins,1,Jeremy Swayman,G
+Boston Bruins,18,Pavel Zacha,C
+Boston Bruins,91,Nikita Zadorov,D
+Buffalo Sabres,6,Zach Benson,LW
+Buffalo Sabres,10,Sam Carrick,C
+Buffalo Sabres,–,Louis Crevier,D
+Buffalo Sabres,26,Rasmus Dahlin(C),D
+Buffalo Sabres,15,Justin Danforth,RW
+Buffalo Sabres,91,Josh Doan,RW
+Buffalo Sabres,92,Colten Ellis,G
+Buffalo Sabres,–,Dennis Gilbert,D
+Buffalo Sabres,94,Konsta Helenius,C
+Buffalo Sabres,48,Tyson Kozak,C
+Buffalo Sabres,19,Peyton Krebs,C
+Buffalo Sabres,20,Jiri Kulich,C
+Buffalo Sabres,1,Ukko-Pekka Luukkonen,G
+Buffalo Sabres,34,Alex Lyon,G
+Buffalo Sabres,29,Beck Malenstyn,LW
+Buffalo Sabres,71,Ryan McLeod,C
+Buffalo Sabres,73,Zach Metsa,D
+Buffalo Sabres,9,Josh Norris,C
+Buffalo Sabres,86,Noah Ostlund,C
+Buffalo Sabres,25,Owen Power,D
+Buffalo Sabres,22,Jack Quinn,RW
+Buffalo Sabres,23,Mattias Samuelsson(A),D
+Buffalo Sabres,–,Conor Sheary,LW
+Buffalo Sabres,72,Tage Thompson(A),C
+Buffalo Sabres,21,Conor Timmins,D
+Buffalo Sabres,–,Olen Zellweger,D
+Buffalo Sabres,17,Jason Zucker,LW
+Detroit Red Wings,22,Mason Appleton,C
+Detroit Red Wings,–,Viktor Arvidsson,RW
+Detroit Red Wings,25,Jacob Bernard-Docker,D
+Detroit Red Wings,28,Michael Brandsegg-Nygård,RW
+Detroit Red Wings,–,Jacob Bryson,D
+Detroit Red Wings,8,Ben Chiarot,D
+Detroit Red Wings,37,J. T. Compher,LW
+Detroit Red Wings,18,Andrew Copp,C
+Detroit Red Wings,93,Alex DeBrincat,RW
+Detroit Red Wings,77,Simon Edvinsson,D
+Detroit Red Wings,72,Justin Faulk,D
+Detroit Red Wings,58,Emmitt Finnie,LW
+Detroit Red Wings,36,John Gibson,G
+Detroit Red Wings,20,Albert Johansson,D
+Detroit Red Wings,92,Marco Kasper,C
+Detroit Red Wings,–,Keegan Kolesar,RW
+Detroit Red Wings,71,Dylan Larkin(C),C
+Detroit Red Wings,34,Carter Mazur,LW
+Detroit Red Wings,27,Michael Rasmussen,C
+Detroit Red Wings,23,Lucas Raymond(A),LW
+Detroit Red Wings,44,Axel Sandin-Pellikka,D
+Detroit Red Wings,53,Moritz Seider(A),D
+Detroit Red Wings,–,Daniil Tarasov,G
+Florida Panthers,26,Uvis Balinskis,D
+Florida Panthers,16,Aleksander Barkov(C),C
+Florida Panthers,17,John Beecher,C
+Florida Panthers,9,Sam Bennett,C
+Florida Panthers,5,Aaron Ekblad(A),D
+Florida Panthers,20,Lars Eller,C
+Florida Panthers,42,Gustav Forsling,D
+Florida Panthers,12,Jonah Gadjovich,LW
+Florida Panthers,6,Radko Gudas,D
+Florida Panthers,21,Garnet Hathaway,RW
+Florida Panthers,3,Seth Jones,D
+Florida Panthers,7,Dmitry Kulikov,D
+Florida Panthers,18,Sam Lafferty,C
+Florida Panthers,15,Anton Lundell,C
+Florida Panthers,27,Eetu Luostarinen,C
+Florida Panthers,63,Brad Marchand,LW
+Florida Panthers,25,Jacob Markström,G
+Florida Panthers,77,Niko Mikkola,D
+Florida Panthers,36,Alex Petrovic,D
+Florida Panthers,29,Cole Reinhardt,LW
+Florida Panthers,13,Sam Reinhart,C
+Florida Panthers,40,Akira Schmid,G
+Florida Panthers,79,Cole Schwindt,RW
+Florida Panthers,6,Donovan Sebrango,D
+Florida Panthers,8,Brady Tkachuk,LW
+Florida Panthers,19,Matthew Tkachuk(A),LW
+Florida Panthers,23,Carter Verhaeghe,C
+Montreal Canadiens,17,Josh Anderson,RW
+Montreal Canadiens,–,Brett Berard,LW
+Montreal Canadiens,76,Zachary Bolduc(RFA),LW
+Montreal Canadiens,45,Alexandre Carrier,D
+Montreal Canadiens,13,Cole Caufield,RW
+Montreal Canadiens,77,Kirby Dach,C
+Montreal Canadiens,24,Phillip Danault,C
+Montreal Canadiens,93,Ivan Demidov,RW
+Montreal Canadiens,75,Jakub Dobeš,G
+Montreal Canadiens,53,Noah Dobson,D
+Montreal Canadiens,42,Adam Engström,D
+Montreal Canadiens,71,Jake Evans,C
+Montreal Canadiens,32,Jacob Fowler,G
+Montreal Canadiens,21,Kaiden Guhle,D
+Montreal Canadiens,48,Lane Hutson,D
+Montreal Canadiens,91,Oliver Kapanen,C
+Montreal Canadiens,8,Mike Matheson(A),D
+Montreal Canadiens,–,Hunter McKown,C
+Montreal Canadiens,35,Sam Montembeault,G
+Montreal Canadiens,15,Alex Newhook,C
+Montreal Canadiens,–,Sam Poulin,C
+Montreal Canadiens,20,Juraj Slafkovský,LW
+Montreal Canadiens,47,Jayden Struble,D
+Montreal Canadiens,14,Nick Suzuki(C),C
+Montreal Canadiens,–,Maksymilian Szuber(RFA),D
+Montreal Canadiens,85,Alexandre Texier,LW
+Montreal Canadiens,–,Reilly Walsh,D
+Montreal Canadiens,72,Arber Xhekaj(RFA),D
+Ottawa Senators,22,Michael Amadio,RW
+Ottawa Senators,19,Drake Batherson,RW
+Ottawa Senators,54,Tyler Boucher,RW
+Ottawa Senators,53,Xavier Bourgault,C
+Ottawa Senators,95,Andre Burakovsky,LW
+Ottawa Senators,72,Thomas Chabot(A),D
+Ottawa Senators,21,Nick Cousins,C
+Ottawa Senators,24,Dylan Cozens,C
+Ottawa Senators,5,Cameron Crotty,D
+Ottawa Senators,27,William Eklund,LW
+Ottawa Senators,30,Samuel Ersson,G
+Ottawa Senators,37,Warren Foegele,LW
+Ottawa Senators,28,Claude Giroux(A),RW
+Ottawa Senators,71,Ridly Greig,C
+Ottawa Senators,34,Stephen Halliday,C
+Ottawa Senators,42,Hayden Hodgson,RW
+Ottawa Senators,43,Tyler Kleven,D
+Ottawa Senators,23,Kurtis MacDermid,LW
+Ottawa Senators,33,Nikolas Matinpalo,D
+Ottawa Senators,1,Leevi Meriläinen,G
+Ottawa Senators,63,Oskar Petterson,F
+Ottawa Senators,12,Shane Pinto,C
+Ottawa Senators,85,Jake Sanderson,D
+Ottawa Senators,10,Jordan Spence,D
+Ottawa Senators,18,Tim Stützle,C
+Ottawa Senators,35,Linus Ullmark,G
+Ottawa Senators,26,Carter Yakemchuk,D
+Ottawa Senators,20,Fabian Zetterlund,LW
+Ottawa Senators,2,Artem Zub,D
+Tampa Bay Lightning,74,John Carlson,D
+Tampa Bay Lightning,81,Erik Cernak,D
+Tampa Bay Lightning,71,Anthony Cirelli,C
+Tampa Bay Lightning,24,Max Crozier,D
+Tampa Bay Lightning,51,Charle-Edouard D'Astous,D
+Tampa Bay Lightning,14,Conor Geekie,C
+Tampa Bay Lightning,28,Zemgus Girgensons,LW
+Tampa Bay Lightning,93,Gage Goncalves,C
+Tampa Bay Lightning,37,Yanni Gourde,C
+Tampa Bay Lightning,59,Jake Guentzel,LW
+Tampa Bay Lightning,38,Brandon Hagel,LW
+Tampa Bay Lightning,10,Jansen Harkins,C
+Tampa Bay Lightning,77,Victor Hedman(C),D
+Tampa Bay Lightning,35,Dennis Hildeby,G
+Tampa Bay Lightning,29,Pontus Holmberg,RW
+Tampa Bay Lightning,17,Dominic James,C
+Tampa Bay Lightning,31,Jonas Johansson,G
+Tampa Bay Lightning,86,Nikita Kucherov(A),RW
+Tampa Bay Lightning,78,Emil Lilleberg,D
+Tampa Bay Lightning,27,Ryan McDonagh(A),D
+Tampa Bay Lightning,95,Ilya Mikheyev,RW
+Tampa Bay Lightning,90,J. J. Moser,D
+Tampa Bay Lightning,21,Brayden Point,C
+Tampa Bay Lightning,46,Scott Sabourin,RW
+Tampa Bay Lightning,88,Andrei Vasilevskiy,G
+Tampa Bay Lightning,25,Jeffrey Viel,LW
+Toronto Maple Leafs,–,Emil Andrae,D
+Toronto Maple Leafs,–,Teddy Blueger,C
+Toronto Maple Leafs,72,Sergei Bobrovsky,G
+Toronto Maple Leafs,11,Max Domi,LW
+Toronto Maple Leafs,–,Brandon Duhaime,LW
+Toronto Maple Leafs,95,Oliver Ekman-Larsson,D
+Toronto Maple Leafs,29,Benoit-Olivier Groulx,C
+Toronto Maple Leafs,43,Luke Haymes,LW
+Toronto Maple Leafs,81,Dakota Joshua,C
+Toronto Maple Leafs,23,Matthew Knies,LW
+Toronto Maple Leafs,18,Steven Lorentz,C
+Toronto Maple Leafs,–,Zack MacEwen,C
+Toronto Maple Leafs,34,Auston Matthews(C),C
+Toronto Maple Leafs,22,Jake McCabe,D
+Toronto Maple Leafs,92,Gavin McKenna,LW
+Toronto Maple Leafs,51,Philippe Myers,D
+Toronto Maple Leafs,88,William Nylander,RW
+Toronto Maple Leafs,–,Nick Paul,LW
+Toronto Maple Leafs,–,Darren Raddysh,D
+Toronto Maple Leafs,44,Morgan Rielly(A),D
+Toronto Maple Leafs,96,Jack Roslovic,C
+Toronto Maple Leafs,–,Colton Sissons,C
+Toronto Maple Leafs,28,Troy Stecher,D
+Toronto Maple Leafs,41,Anthony Stolarz,G
+Toronto Maple Leafs,8,Christopher Tanev,D
+Toronto Maple Leafs,91,John Tavares(A),C
+Carolina Hurricanes,20,Sebastian Aho(A),C
+Carolina Hurricanes,53,Jackson Blake,RW
+Carolina Hurricanes,32,Brandon Bussi,G
+Carolina Hurricanes,28,William Carrier,LW
+Carolina Hurricanes,5,Jalen Chatfield,D
+Carolina Hurricanes,44,Nicolas Deslauriers,LW
+Carolina Hurricanes,27,Nikolaj Ehlers,LW
+Carolina Hurricanes,4,Shayne Gostisbehere,D
+Carolina Hurricanes,71,Taylor Hall,LW
+Carolina Hurricanes,77,Mark Jankowski,C
+Carolina Hurricanes,24,Seth Jarvis,RW
+Carolina Hurricanes,52,Pyotr Kochetkov,G
+Carolina Hurricanes,82,Jesperi Kotkaniemi,C
+Carolina Hurricanes,48,Jordan Martinook(A),LW
+Carolina Hurricanes,19,K'Andre Miller,D
+Carolina Hurricanes,21,Alexander Nikishin(RFA),D
+Carolina Hurricanes,50,Eric Robinson,LW
+Carolina Hurricanes,74,Jaccob Slavin(A),D
+Carolina Hurricanes,11,Jordan Staal(C),C
+Carolina Hurricanes,22,Logan Stankoven,C
+Carolina Hurricanes,37,Andrei Svechnikov,RW
+Carolina Hurricanes,26,Sean Walker,D
+Columbus Blue Jackets,2,Jake Christiansen,D
+Columbus Blue Jackets,–,Pheonix Copley,G
+Columbus Blue Jackets,3,Charlie Coyle,C
+Columbus Blue Jackets,15,Dante Fabbro,D
+Columbus Blue Jackets,19,Adam Fantilli(RFA),C
+Columbus Blue Jackets,83,Conor Garland,RW
+Columbus Blue Jackets,73,Jet Greaves,G
+Columbus Blue Jackets,44,Erik Gudbranson(A),D
+Columbus Blue Jackets,–,Danton Heinen,LW
+Columbus Blue Jackets,91,Kent Johnson,C
+Columbus Blue Jackets,94,Ryan Lomberg,LW
+Columbus Blue Jackets,21,Isac Lundestrom,C
+Columbus Blue Jackets,86,Kirill Marchenko,RW
+Columbus Blue Jackets,5,Denton Mateychuk,D
+Columbus Blue Jackets,90,Elvis Merzlikins,G
+Columbus Blue Jackets,23,Sean Monahan,C
+Columbus Blue Jackets,43,Valeri Nichushkin,RW
+Columbus Blue Jackets,24,Mathieu Olivier,RW
+Columbus Blue Jackets,9,Ivan Provorov,D
+Columbus Blue Jackets,78,Damon Severson,D
+Columbus Blue Jackets,4,Cole Sillinger,C
+Columbus Blue Jackets,10,Dmitri Voronkov,C
+Columbus Blue Jackets,8,Zach Werenski(A),D
+Columbus Blue Jackets,11,Miles Wood,LW
+New Jersey Devils,34,Jake Allen,G
+New Jersey Devils,72,Nick Bjugstad,C
+New Jersey Devils,–,Jesper Boqvist,C
+New Jersey Devils,63,Jesper Bratt(A),LW
+New Jersey Devils,16,Connor Brown,RW
+New Jersey Devils,–,Declan Chisholm,D
+New Jersey Devils,50,Nico Daws,G
+New Jersey Devils,5,Brenden Dillon,D
+New Jersey Devils,12,Cody Glass,C
+New Jersey Devils,81,Arseni Gritsyuk,RW
+New Jersey Devils,29,Lenni Hämeenaho,RW
+New Jersey Devils,7,Dougie Hamilton,D
+New Jersey Devils,13,Nico Hischier(C),C
+New Jersey Devils,86,Jack Hughes(A),C
+New Jersey Devils,43,Luke Hughes,D
+New Jersey Devils,8,Johnathan Kovacevic,D
+New Jersey Devils,–,Anthony Mantha,RW
+New Jersey Devils,28,Timo Meier,RW
+New Jersey Devils,91,Dawson Mercer,C
+New Jersey Devils,11,Stefan Noesen,RW
+New Jersey Devils,22,Brett Pesce,D
+New Jersey Devils,–,David Rittich,G
+New Jersey Devils,–,Evan Rodrigues,C
+New Jersey Devils,71,Jonas Siegenthaler,D
+New Jersey Devils,–,Anton Silayev,D
+New Jersey Devils,–,Riley Tufte,LW
+New York Islanders,13,Mathew Barzal,C
+New York Islanders,–,Mitchell Chaffee,RW
+New York Islanders,53,Casey Cizikas,C
+New York Islanders,77,Tony DeAngelo,D
+New York Islanders,11,Anthony Duclair,LW
+New York Islanders,18,Pierre Engvall,LW
+New York Islanders,51,Emil Heineman,LW
+New York Islanders,92,Simon Holmstrom,RW
+New York Islanders,14,Bo Horvat(A),C
+New York Islanders,–,Matthew Kessel,D
+New York Islanders,–,Matias Maccelli,LW
+New York Islanders,32,Kyle MacLean,C
+New York Islanders,24,Scott Mayfield,D
+New York Islanders,44,Jean-Gabriel Pageau,C
+New York Islanders,81,Ondrej Palat,LW
+New York Islanders,21,Kyle Palmieri(A),RW
+New York Islanders,3,Adam Pelech,D
+New York Islanders,6,Ryan Pulock(A),D
+New York Islanders,64,Calum Ritchie,C
+New York Islanders,28,Alexander Romanov,D
+New York Islanders,48,Matthew Schaefer,D
+New York Islanders,10,Brayden Schenn,C
+New York Islanders,30,Ilya Sorokin,G
+New York Islanders,–,Vitek Vanecek,G
+New York Islanders,40,Semyon Varlamov,G
+New York Rangers,28,Oliver Bjorkstrand,RW
+New York Rangers,49,Jaroslav Chmelar,W
+New York Rangers,–,Dennis Cholowski,D
+New York Rangers,50,Will Cuylle,LW
+New York Rangers,16,Pavel Dorofeyev,F
+New York Rangers,5,Sean Durzi,D
+New York Rangers,45,Drew Fortescue,D
+New York Rangers,23,Adam Fox(A),D
+New York Rangers,33,Dylan Garand,G
+New York Rangers,44,Vladislav Gavrikov,D
+New York Rangers,6,Vincent Iorio(RFA),D
+New York Rangers,24,Tye Kartye,LW
+New York Rangers,70,Joonas Korpisalo,G
+New York Rangers,42,Noah Laba,C
+New York Rangers,13,Alexis Lafreniere,LW
+New York Rangers,10,J. T. Miller(C),LW
+New York Rangers,71,Juuso Parssinen,C
+New York Rangers,94,Gabe Perreault,RW
+New York Rangers,26,Marcus Pettersson,D
+New York Rangers,14,Taylor Raddysh,RW
+New York Rangers,73,Matt Rempe,C
+New York Rangers,29,Matthew Robertson,D
+New York Rangers,4,Braden Schneider,D
+New York Rangers,31,Igor Shesterkin,G
+New York Rangers,38,Adam Sykora,LW
+New York Rangers,18,Urho Vaakanainen,D
+New York Rangers,90,Joe Veleno,C
+New York Rangers,93,Mika Zibanejad(A),C
+Philadelphia Flyers,–,Noel Acciari,C
+Philadelphia Flyers,86,Denver Barkey,C
+Philadelphia Flyers,44,Simon Benoit,D
+Philadelphia Flyers,64,Carson Bjarnason,G
+Philadelphia Flyers,59,Oliver Bonk,D
+Philadelphia Flyers,20,Alex Bump,LW
+Philadelphia Flyers,27,Noah Cates,LW
+Philadelphia Flyers,14,Sean Couturier(C),C
+Philadelphia Flyers,9,Jamie Drysdale,D
+Philadelphia Flyers,22,Christian Dvorak,C
+Philadelphia Flyers,71,Tyson Foerster,RW
+Philadelphia Flyers,78,Jacob Gaucher,C
+Philadelphia Flyers,3,Helge Grans,D
+Philadelphia Flyers,29,Nikita Grebenkin,RW
+Philadelphia Flyers,91,Carl Grundstrom,RW
+Philadelphia Flyers,5,David Jiricek,D
+Philadelphia Flyers,35,Aleksei Kolosov,G
+Philadelphia Flyers,11,Travis Konecny(A),RW
+Philadelphia Flyers,77,Jett Luchanko,C
+Philadelphia Flyers,94,Porter Martone,RW
+Philadelphia Flyers,75,Hunter McDonald(RFA),D
+Philadelphia Flyers,39,Matvei Michkov,RW
+Philadelphia Flyers,55,Rasmus Ristolainen,D
+Philadelphia Flyers,6,Travis Sanheim(A),D
+Philadelphia Flyers,24,Nick Seeler,D
+Philadelphia Flyers,74,Owen Tippett,RW
+Philadelphia Flyers,80,Daniel Vladar,G
+Philadelphia Flyers,53,Joseph Woll,G
+Philadelphia Flyers,8,Cam York,D
+Philadelphia Flyers,46,Trevor Zegras,C
+Pittsburgh Penguins,16,Justin Brazeau,RW
+Pittsburgh Penguins,72,Declan Carlile,D
+Pittsburgh Penguins,59,Egor Chinakhov,RW
+Pittsburgh Penguins,87,Sidney Crosby(C),C
+Pittsburgh Penguins,19,Connor Dewar,LW/C
+Pittsburgh Penguins,32,Tomáš Galvas,D
+Pittsburgh Penguins,49,Sam Girard,D
+Pittsburgh Penguins,27,Ryan Graves,D
+Pittsburgh Penguins,13,David Gustafsson,C
+Pittsburgh Penguins,11,Filip Hållander,RW
+Pittsburgh Penguins,82,Caleb Jones,D
+Pittsburgh Penguins,65,Erik Karlsson,D
+Pittsburgh Penguins,81,Ben Kindel,C
+Pittsburgh Penguins,6,Kaedan Korczak,D
+Pittsburgh Penguins,10,Andrei Kuzmenko,RW
+Pittsburgh Penguins,22,Hendrix Lapierre,C
+Pittsburgh Penguins,58,Kris Letang(A),D
+Pittsburgh Penguins,57,Jake Livanavage,D
+Pittsburgh Penguins,46,Blake Lizotte,C
+Pittsburgh Penguins,71,Evgeni Malkin(A),C/LW
+Pittsburgh Penguins,1,Sergei Murashov,G
+Pittsburgh Penguins,18,Tommy Novak,C/LW
+Pittsburgh Penguins,–,Oliver Okuliar,RW
+Pittsburgh Penguins,38,Owen Pickering,D
+Pittsburgh Penguins,67,Rickard Rakell,RW/C
+Pittsburgh Penguins,14,Nick Robertson,LW
+Pittsburgh Penguins,17,Bryan Rust,RW
+Pittsburgh Penguins,37,Artūrs Šilovs,G
+Pittsburgh Penguins,25,Elmer Söderblom,LW
+Pittsburgh Penguins,7,Ilya Solovyov,D
+Pittsburgh Penguins,57,Trevor van Riemsdyk,D
+Washington Capitals,72,Anthony Beauvillier,LW
+Washington Capitals,76,Jonny Brodzinski,C
+Washington Capitals,6,Jakob Chychrun,D
+Washington Capitals,73,Vincent Desharnais,D
+Washington Capitals,80,Pierre-Luc Dubois,C
+Washington Capitals,40,Josh Dunne,C
+Washington Capitals,42,Martin Fehervary,D
+Washington Capitals,53,Ethen Frank,C
+Washington Capitals,4,Justin Holl,D
+Washington Capitals,44,Cole Hutson,D
+Washington Capitals,22,Boone Jenner,C
+Washington Capitals,25,Jordan Kyrou,RW
+Washington Capitals,9,Ryan Leonard,RW
+Washington Capitals,27,Timothy Liljegren,D
+Washington Capitals,79,Charlie Lindgren,G
+Washington Capitals,52,Dylan McIlrath,D
+Washington Capitals,8,Alexander Ovechkin(C),LW
+Washington Capitals,21,Aliaksei Protas,C
+Washington Capitals,3,Matt Roy,D
+Washington Capitals,38,Rasmus Sandin,D
+Washington Capitals,34,Justin Sourdif,RW
+Washington Capitals,17,Dylan Strome(A),C
+Washington Capitals,48,Logan Thompson,G
+Washington Capitals,89,Alex Tuch,RW
+Washington Capitals,43,Tom Wilson(A),RW
+Anaheim Ducks,31,Laurent Brossoit,G
+Anaheim Ducks,91,Leo Carlsson(A),C
+Anaheim Ducks,28,Judd Caulfield,RW
+Anaheim Ducks,68,Damian Clara,G
+Anaheim Ducks,12,Sam Colangelo,RW
+Anaheim Ducks,1,Lukas Dostal,G
+Anaheim Ducks,–,Sean Farrell,C
+Anaheim Ducks,41,Nathan Gaucher,C
+Anaheim Ducks,61,Cutter Gauthier(RFA),LW
+Anaheim Ducks,64,Mikael Granlund,C
+Anaheim Ducks,18,AJ Greer,LW
+Anaheim Ducks,38,James Hamblin,C
+Anaheim Ducks,14,Drew Helleson,D
+Anaheim Ducks,55,Tyson Hinds,D
+Anaheim Ducks,33,Ville Husso,G
+Anaheim Ducks,4,Nick Jensen,D
+Anaheim Ducks,17,Alex Killorn(A),LW
+Anaheim Ducks,40,Nikita Klepov,RW
+Anaheim Ducks,20,Chris Kreider,LW
+Anaheim Ducks,2,Jackson LaCombe(A),D
+Anaheim Ducks,67,Tristan Luneau,D
+Anaheim Ducks,39,Jeff Malott,LW
+Anaheim Ducks,95,Roger McQueen,C
+Anaheim Ducks,98,Pavel Mintyukov,D
+Anaheim Ducks,34,Travis Mitchell,D
+Anaheim Ducks,3,Ian Moore,D
+Anaheim Ducks,48,Nico Myatovic,LW
+Anaheim Ducks,13,Nikita Nesterenko,C
+Anaheim Ducks,43,Marcus Nordmark,LW
+Anaheim Ducks,52,Lucas Pettersson,C
+Anaheim Ducks,–,Coulson Pitre,RW
+Anaheim Ducks,25,Ryan Poehling,C
+Anaheim Ducks,58,Ethan Procyszyn,C
+Anaheim Ducks,26,Corey Schueneman,D
+Anaheim Ducks,45,Beckett Sennecke,RW
+Anaheim Ducks,57,Yegor Sidorov,RW
+Anaheim Ducks,63,Konnor Smith,D
+Anaheim Ducks,50,Stian Solberg,D
+Anaheim Ducks,78,Tomas Suchanek,G
+Anaheim Ducks,19,Troy Terry,RW
+Anaheim Ducks,87,Herman Traff,RW
+Anaheim Ducks,77,Frank Vatrano,RW
+Anaheim Ducks,24,Anton Wahlberg,C
+Anaheim Ducks,47,Noah Warren,D
+Anaheim Ducks,42,Tim Washe,C
+Anaheim Ducks,37,Jett Woo,D
+Calgary Flames,11,Mikael Backlund(C),C
+Calgary Flames,7,Kevin Bahl,D
+Calgary Flames,48,Hunter Brzustewicz,D
+Calgary Flames,1,Devin Cooley,G
+Calgary Flames,27,Matt Coronato,RW
+Calgary Flames,86,Joel Farabee,LW
+Calgary Flames,16,Morgan Frost,C
+Calgary Flames,92,Matvei Gridin,RW
+Calgary Flames,39,Tyson Gross,C
+Calgary Flames,44,Joel Hanley,D
+Calgary Flames,29,Samuel Honzek,LW
+Calgary Flames,10,Jonathan Huberdeau(A),LW
+Calgary Flames,64,Ben Jones,C
+Calgary Flames,43,Adam Klapka,RW
+Calgary Flames,37,Yan Kuznetsov,D
+Calgary Flames,–,Jacob Middleton,D
+Calgary Flames,71,Šimon Nemec,D
+Calgary Flames,94,Brayden Pachal,D
+Calgary Flames,19,Zayne Parekh,D
+Calgary Flames,76,Martin Pospíšil,C
+Calgary Flames,17,Yegor Sharangovich,C
+Calgary Flames,22,Ryan Strome,C
+Calgary Flames,–,Maxim Tsyplakov,RW
+Calgary Flames,28,Zach Whitecloud,D
+Calgary Flames,52,Abram Wiebe,D
+Calgary Flames,32,Dustin Wolf,G
+Calgary Flames,47,Connor Zary,C
+Edmonton Oilers,30,Frederik Andersen,G
+Edmonton Oilers,82,Beau Akey,D
+Edmonton Oilers,2,Evan Bouchard,D
+Edmonton Oilers,44,Joshua Brown,D
+Edmonton Oilers,73,Damien Carfagna,D
+Edmonton Oilers,78,Tomas Cibulka,D
+Edmonton Oilers,64,Connor Clattenburg,C
+Edmonton Oilers,34,Colton Dach,C
+Edmonton Oilers,40,Nathaniel Day,G
+Edmonton Oilers,16,Jason Dickinson,C
+Edmonton Oilers,29,Leon Draisaitl(A),C
+Edmonton Oilers,14,Mattias Ekholm,D
+Edmonton Oilers,49,Ty Emberson,D
+Edmonton Oilers,10,Trent Frederic,C
+Edmonton Oilers,53,Isaac Howard,LW
+Edmonton Oilers,23,Quinn Hutson,RW
+Edmonton Oilers,18,Zach Hyman,LW
+Edmonton Oilers,13,Mattias Janmark,LW
+Edmonton Oilers,35,Tristan Jarry,G
+Edmonton Oilers,46,Max Jones,LW
+Edmonton Oilers,34,Samuel Jonsson,G
+Edmonton Oilers,21,Mathieu Joseph,RW
+Edmonton Oilers,42,Kasperi Kapanen,RW
+Edmonton Oilers,37,Atro Leppanen,D
+Edmonton Oilers,27,Devon Levi,G
+Edmonton Oilers,57,Viljami Marjala,LW
+Edmonton Oilers,–,Owen Michaels,RW
+Edmonton Oilers,97,Connor McDavid(C),C
+Edmonton Oilers,85,Shakir Mukhamadullin,D
+Edmonton Oilers,5,Connor Murphy,D
+Edmonton Oilers,56,William Nicholl,C
+Edmonton Oilers,93,Ryan Nugent-Hopkins(A),C
+Edmonton Oilers,92,Vasily Podkolzin,RW
+Edmonton Oilers,–,Aku Raty,RW
+Edmonton Oilers,75,Alec Regula,D
+Edmonton Oilers,81,Josh Samanski,C
+Edmonton Oilers,22,Matt Savoie,C
+Edmonton Oilers,6,Ryan Shea,D
+Edmonton Oilers,24,Spencer Stastney,D
+Edmonton Oilers,70,James Stefan,RW
+Edmonton Oilers,61,Riley Stillman,D
+Edmonton Oilers,41,Brady Stonehouse,RW
+Edmonton Oilers,90,Matt Tomkins,G
+Edmonton Oilers,–,Eduards Tralmaks,RW
+Edmonton Oilers,32,Connor Ungar,G
+Edmonton Oilers,96,Jake Walman,D
+Los Angeles Kings,44,Mikey Anderson(A),D
+Los Angeles Kings,40,Joel Armia,RW
+Los Angeles Kings,55,Quinton Byfield,C
+Los Angeles Kings,5,Cody Ceci,D
+Los Angeles Kings,92,Brandt Clarke,D
+Los Angeles Kings,8,Drew Doughty(A),D
+Los Angeles Kings,2,Brian Dumoulin,D
+Los Angeles Kings,6,Joel Edmundson,D
+Los Angeles Kings,22,Kevin Fiala,RW
+Los Angeles Kings,31,Anton Forsberg,G
+Los Angeles Kings,–,Carter George,G
+Los Angeles Kings,–,Erik Gustafsson,D
+Los Angeles Kings,56,Erik Haula,LW
+Los Angeles Kings,79,Samuel Helenius,C
+Los Angeles Kings,9,Adrian Kempe(A),LW
+Los Angeles Kings,35,Darcy Kuemper,G
+Los Angeles Kings,14,Alex Laferriere,RW
+Los Angeles Kings,21,Scott Laughton,C
+Los Angeles Kings,12,Trevor Moore,LW
+Los Angeles Kings,10,Artemi Panarin,LW
+Los Angeles Kings,–,Lane Pederson,C
+Los Angeles Kings,–,Scott Perunovich,D
+Los Angeles Kings,–,Corey Perry,RW
+Los Angeles Kings,15,Alex Turcotte,C
+Los Angeles Kings,52,Taylor Ward,RW
+Los Angeles Kings,–,Mats Zuccarello,RW
+San Jose Sharks,30,Yaroslav Askarov,G
+San Jose Sharks,42,Luca Cagnoni,D
+San Jose Sharks,71,Macklin Celebrini(A),C
+San Jose Sharks,92,Igor Chernyshov,LW
+San Jose Sharks,1,Eric Comrie,G
+San Jose Sharks,10,Ty Dellandrea,C
+San Jose Sharks,6,Sam Dickinson,D
+San Jose Sharks,81,Adam Gaudette,RW
+San Jose Sharks,23,Barclay Goodrow(A),RW
+San Jose Sharks,51,Collin Graf,RW
+San Jose Sharks,7,Michael Kesselring,D
+San Jose Sharks,27,Mason Marchment,LW
+San Jose Sharks,77,Michael Misa,C
+San Jose Sharks,33,Alex Nedeljkovic,G
+San Jose Sharks,25,Darnell Nurse,D
+San Jose Sharks,9,Dmitry Orlov,D
+San Jose Sharks,63,Zack Ostapchuk,C
+San Jose Sharks,44,Kiefer Sherwood,RW
+San Jose Sharks,2,Will Smith,C
+San Jose Sharks,41,Ivar Stenberg,LW
+San Jose Sharks,73,Tyler Toffoli(A),RW
+San Jose Sharks,65,Jacob Trouba,D
+San Jose Sharks,21,Alexander Wennberg(A),C
+Seattle Kraken,10,Matty Beniers(A),C
+Seattle Kraken,27,Berkly Catton,C
+Seattle Kraken,35,Joey Daccord,G
+Seattle Kraken,–,Curtis Douglas,C
+Seattle Kraken,29,Vince Dunn,D
+Seattle Kraken,7,Jordan Eberle(C),RW
+Seattle Kraken,41,Ryker Evans,D
+Seattle Kraken,8,Cale Fleury,D
+Seattle Kraken,89,Frederick Gaudreau,C
+Seattle Kraken,31,Philipp Grubauer,G
+Seattle Kraken,84,Kaapo Kakko,RW
+Seattle Kraken,6,Adam Larsson(A),D
+Seattle Kraken,55,Ryan Lindgren,D
+Seattle Kraken,28,Josh Mahura,D
+Seattle Kraken,19,Jared McCann,C
+Seattle Kraken,74,Bobby McMann,C
+Seattle Kraken,63,Jacob Melanson(RFA),RW
+Seattle Kraken,59,Ben Meyers,C
+Seattle Kraken,62,Brandon Montour,D
+Seattle Kraken,38,Jani Nyman,RW
+Seattle Kraken,11,Mackie Samoskevich,RW
+Seattle Kraken,9,Chandler Stephenson,C
+Seattle Kraken,26,Ryan Winterton,C
+Seattle Kraken,51,Shane Wright,C
+Vancouver Canucks,6,Brock Boeser(A),RW
+Vancouver Canucks,8,Zeev Buium,D
+Vancouver Canucks,77,Filip Chytil,C
+Vancouver Canucks,47,Paul Cotter,C
+Vancouver Canucks,74,Jake DeBrusk,RW
+Vancouver Canucks,35,Thatcher Demko,G
+Vancouver Canucks,–,Trey Fix-Wolansky,RW
+Vancouver Canucks,7,Brendan Gallagher,RW
+Vancouver Canucks,17,Filip Hronek(A),D
+Vancouver Canucks,94,Linus Karlsson,C
+Vancouver Canucks,32,Kevin Lankinen,G
+Vancouver Canucks,90,Victor Mancini,D
+Vancouver Canucks,18,Drew O'Connor,LW
+Vancouver Canucks,92,Liam Öhgren,LW
+Vancouver Canucks,4,Jamie Oleksiak,D
+Vancouver Canucks,25,Elias Pettersson,D
+Vancouver Canucks,40,Elias Pettersson(A),C
+Vancouver Canucks,54,Aatu Räty,C
+Vancouver Canucks,23,Marco Rossi,C
+Vancouver Canucks,63,Max Sasson,C
+Vancouver Canucks,2,Luke Schenn,D
+Vancouver Canucks,–,Matthew Stienburg,C
+Vancouver Canucks,–,Akil Thomas,C
+Vancouver Canucks,60,Nikita Tolopilo,G
+Vancouver Canucks,5,Tom Willander,D
+Vegas Golden Knights,4,Rasmus Andersson,D
+Vegas Golden Knights,49,Ivan Barbashev,C
+Vegas Golden Knights,42,Braeden Bowman,RW
+Vegas Golden Knights,52,Dylan Coghlan,D
+Vegas Golden Knights,26,Nic Dowd,C
+Vegas Golden Knights,9,Jack Eichel(A),C
+Vegas Golden Knights,17,Marc Gatcomb,C
+Vegas Golden Knights,15,Noah Hanifin,D
+Vegas Golden Knights,79,Carter Hart,G
+Vegas Golden Knights,14,Ville Heinola,D
+Vegas Golden Knights,48,Tomas Hertl,C
+Vegas Golden Knights,33,Adin Hill,G
+Vegas Golden Knights,10,Alexander Holtz,RW
+Vegas Golden Knights,21,Brett Howden,C
+Vegas Golden Knights,71,William Karlsson(A),C
+Vegas Golden Knights,5,Jeremy Lauzon,D
+Vegas Golden Knights,93,Mitch Marner,RW
+Vegas Golden Knights,3,Brayden McNabb,D
+Vegas Golden Knights,95,Victor Olofsson,LW
+Vegas Golden Knights,61,Mark Stone(C),RW
+Vegas Golden Knights,27,Shea Theodore,D
+Vegas Golden Knights,29,Parker Wotherspoon,D
+Chicago Blackhawks,98,Connor Bedard(A),C
+Chicago Blackhawks,59,Tyler Bertuzzi(A),LW
+Chicago Blackhawks,90,Sacha Boisvert,C
+Chicago Blackhawks,24,Bowen Byram,D
+Chicago Blackhawks,28,Ian Cole,D
+Chicago Blackhawks,38,Ethan Del Mastro(RFA),D
+Chicago Blackhawks,8,Ryan Donato,C
+Chicago Blackhawks,16,Anton Frondell,C
+Chicago Blackhawks,20,Ryan Greene,C
+Chicago Blackhawks,12,Jordan Greenway,LW
+Chicago Blackhawks,44,Wyatt Kaiser,D
+Chicago Blackhawks,88,Patrick Kane,RW
+Chicago Blackhawks,80,Roman Kantserov,RW
+Chicago Blackhawks,30,Spencer Knight,G
+Chicago Blackhawks,14,Kevin Korchinski(RFA),D
+Chicago Blackhawks,76,Nick Lardis,LW
+Chicago Blackhawks,55,Artyom Levshunov,D
+Chicago Blackhawks,26,Andrew Mangiapane,LW
+Chicago Blackhawks,11,Oliver Moore,C
+Chicago Blackhawks,91,Frank Nazar,C
+Chicago Blackhawks,6,Sam Rinzel,D
+Chicago Blackhawks,84,Landon Slaggert,LW
+Chicago Blackhawks,22,Cole Smith,LW
+Chicago Blackhawks,40,Arvid Soderblom,G
+Chicago Blackhawks,86,Teuvo Teravainen,C
+Chicago Blackhawks,25,Dominic Toninato,C
+Chicago Blackhawks,72,Alex Vlasic,D
+Colorado Avalanche,39,Mackenzie Blackwood,G
+Colorado Avalanche,54,Gavin Brindley,RW
+Colorado Avalanche,84,Brent Burns,D
+Colorado Avalanche,–,Vinnie Hinostroza,C
+Colorado Avalanche,–,Noah Juulsen,D
+Colorado Avalanche,91,Nazem Kadri,C
+Colorado Avalanche,17,Parker Kelly,C
+Colorado Avalanche,27,Brett Kulak,D
+Colorado Avalanche,–,Zachary L'Heureux,LW
+Colorado Avalanche,92,Gabriel Landeskog(C),LW
+Colorado Avalanche,62,Artturi Lehkonen,LW
+Colorado Avalanche,–,Fabian Lysell,RW
+Colorado Avalanche,29,Nathan MacKinnon(A),C
+Colorado Avalanche,8,Cale Makar(A),D
+Colorado Avalanche,70,Sam Malinski,D
+Colorado Avalanche,42,Josh Manson,D
+Colorado Avalanche,88,Martin Necas,C
+Colorado Avalanche,11,Brock Nelson,C
+Colorado Avalanche,25,Logan O'Connor,RW
+Colorado Avalanche,10,Nicolas Roy,C
+Colorado Avalanche,9,Jaden Schwartz,LW
+Colorado Avalanche,–,Fedor Svechkov,C
+Colorado Avalanche,7,Devon Toews,D
+Colorado Avalanche,41,Scott Wedgewood,G
+Dallas Stars,10,Oskar Back,C
+Dallas Stars,14,Jamie Benn(C),LW
+Dallas Stars,6,Lian Bichsel,D
+Dallas Stars,15,Colin Blackwell,C
+Dallas Stars,–,Kyle Burroughs,D
+Dallas Stars,20,Kyle Capobianco,D
+Dallas Stars,1,Casey DeSmith,G
+Dallas Stars,95,Matt Duchene,C
+Dallas Stars,12,Radek Faksa,C
+Dallas Stars,55,Thomas Harley,D
+Dallas Stars,4,Miro Heiskanen(A),D
+Dallas Stars,24,Roope Hintz(A),C/LW
+Dallas Stars,49,Justin Hryckowian,C
+Dallas Stars,25,Arttu Hyry,RW
+Dallas Stars,53,Wyatt Johnston,C
+Dallas Stars,–,Joel Kiviranta,LW
+Dallas Stars,23,Esa Lindell(A),D
+Dallas Stars,5,Nils Lundkvist,D
+Dallas Stars,57,Tyler Myers,D
+Dallas Stars,29,Jake Oettinger,G
+Dallas Stars,96,Mikko Rantanen,RW
+Dallas Stars,21,Jason Robertson(RFA),LW
+Dallas Stars,91,Tyler Seguin(A),C
+Dallas Stars,18,Sam Steel,C
+Minnesota Wild,24,Zach Bogosian,D
+Minnesota Wild,12,Matt Boldy,RW
+Minnesota Wild,10,Bobby Brink,RW
+Minnesota Wild,25,Jonas Brodin,D
+Minnesota Wild,20,Blake Coleman,LW
+Minnesota Wild,14,Joel Eriksson Ek,C
+Minnesota Wild,7,Brock Faber,D
+Minnesota Wild,17,Marcus Foligno(A),RW
+Minnesota Wild,71,Nick Foligno,LW
+Minnesota Wild,32,Filip Gustavsson,G
+Minnesota Wild,37,Hunter Haight,C
+Minnesota Wild,38,Ryan Hartman,C
+Minnesota Wild,43,Quinn Hughes,D
+Minnesota Wild,48,Daemon Hunt,D
+Minnesota Wild,97,Kirill Kaprizov(A),LW
+Minnesota Wild,3,Olli Määttä,D
+Minnesota Wild,47,Michael McCarron,C
+Minnesota Wild,31,Calvin Pickard,G
+Minnesota Wild,49,Maxim Shabanov,RW
+Minnesota Wild,46,Jared Spurgeon(C),D
+Minnesota Wild,78,Nico Sturm,C
+Minnesota Wild,13,Yakov Trenin,C
+Minnesota Wild,30,Jesper Wallstedt,G
+Minnesota Wild,22,Danila Yurov,RW
+Nashville Predators,29,Justus Annunen,G
+Nashville Predators,20,Justin Barron,D
+Nashville Predators,–,Mavrik Bourque,RW
+Nashville Predators,–,Ross Colton,C
+Nashville Predators,–,Jack Drury,C
+Nashville Predators,–,Adam Edstrom,C
+Nashville Predators,77,Luke Evangelista,RW
+Nashville Predators,18,Aiden Fink,RW
+Nashville Predators,9,Filip Forsberg(A),LW
+Nashville Predators,41,Nicolas Hague,D
+Nashville Predators,–,Nils Hoglander,LW
+Nashville Predators,59,Roman Josi(C),D
+Nashville Predators,–,Alexander Kerfoot,C
+Nashville Predators,–,Ilya Lyubushkin,D
+Nashville Predators,81,Jonathan Marchessault,C
+Nashville Predators,90,Ryan O'Reilly(A),C
+Nashville Predators,48,Nick Perbix,D
+Nashville Predators,74,Juuse Saros,G
+Nashville Predators,49,Reid Schaefer,LW
+Nashville Predators,76,Brady Skjei,D
+Nashville Predators,91,Steven Stamkos(A),C
+Nashville Predators,85,Ryan Ufko,D
+Nashville Predators,89,Ozzy Wiesblatt,RW
+Nashville Predators,83,Adam Wilsby,D
+Nashville Predators,71,Matthew Wood,LW
+St. Louis Blues,29,Jonatan Berggren,RW
+St. Louis Blues,50,Jordan Binnington,G
+St. Louis Blues,6,Philip Broberg,D
+St. Louis Blues,89,Pavel Buchnevich,LW
+St. Louis Blues,25,Brandon Carlo,D
+St. Louis Blues,–,Dillon Dubé,C
+St. Louis Blues,54,Dalibor Dvorsky,RW
+St. Louis Blues,37,Jack Finley,C
+St. Louis Blues,17,Cam Fowler,D
+St. Louis Blues,30,Joel Hofer,G
+St. Louis Blues,81,Dylan Holloway,LW
+St. Louis Blues,49,Ross Johnston,LW
+St. Louis Blues,23,Logan Mailloux,D
+St. Louis Blues,77,Connor McMichael,C
+St. Louis Blues,83,Mason McTavish,C
+St. Louis Blues,63,Jake Neighbours(A),LW
+St. Louis Blues,55,Colton Parayko(A),D
+St. Louis Blues,21,Jimmy Snuggerud,RW
+St. Louis Blues,70,Oskar Sundqvist,C
+St. Louis Blues,22,Pius Suter,C
+St. Louis Blues,18,Robert Thomas(A),C
+St. Louis Blues,13,Alexey Toropchenko,RW
+St. Louis Blues,75,Tyler Tucker,D
+St. Louis Blues,26,Nathan Walker,LW
+Utah Mammoth,53,Michael Carcone,LW
+Utah Mammoth,92,Logan Cooley,C
+Utah Mammoth,–,Sebastian Cossa,G
+Utah Mammoth,67,Lawson Crouse(A),LW
+Utah Mammoth,57,Nick DeSimone,D
+Utah Mammoth,11,Dylan Guenther,RW
+Utah Mammoth,27,Barrett Hayton,C
+Utah Mammoth,9,Clayton Keller(C),C
+Utah Mammoth,72,Anders Lee,LW
+Utah Mammoth,6,John Marino,D
+Utah Mammoth,22,Jack McBain,C
+Utah Mammoth,38,Liam O'Brien,LW
+Utah Mammoth,–,Andrew Peeke,D
+Utah Mammoth,89,Joshua Roy,RW
+Utah Mammoth,8,Nick Schmaltz,C
+Utah Mammoth,88,Nate Schmidt,D
+Utah Mammoth,98,Mikhail Sergachev(A),D
+Utah Mammoth,26,Dmitriy Simashev,D
+Utah Mammoth,82,Kevin Stenlund,C
+Utah Mammoth,13,Brandon Tanev,LW
+Utah Mammoth,16,Vincent Trocheck,C
+Utah Mammoth,70,Karel Vejmelka,G
+Utah Mammoth,52,MacKenzie Weegar,D
+Utah Mammoth,56,Kailer Yamamoto,RW
+Winnipeg Jets,36,Morgan Barron,C
+Winnipeg Jets,90,Nikita Chibrikov,RW
+Winnipeg Jets,81,Kyle Connor,LW
+Winnipeg Jets,2,Dylan DeMelo,D
+Winnipeg Jets,38,Mario Ferraro,D
+Winnipeg Jets,24,Haydn Fleury,D
+Winnipeg Jets,73,Noah Gregor,LW
+Winnipeg Jets,37,Connor Hellebuyck,G
+Winnipeg Jets,9,Alex Iafallo,LW/C
+Winnipeg Jets,45,Cole Koepke,LW
+Winnipeg Jets,93,Brad Lambert,C
+Winnipeg Jets,17,Adam Lowry(C),C
+Winnipeg Jets,44,Josh Morrissey(A),D
+Winnipeg Jets,7,Vladislav Namestnikov,C
+Winnipeg Jets,62,Nino Niederreiter,RW
+Winnipeg Jets,27,Isak Rosén,RW
+Winnipeg Jets,91,Cole Perfetti,C
+Winnipeg Jets,4,Neal Pionk,D
+Winnipeg Jets,57,Elias Salomonsson,D
+Winnipeg Jets,54,Dylan Samberg,D
+Winnipeg Jets,55,Mark Scheifele(A),C
+Winnipeg Jets,74,Stuart Skinner,G
+Winnipeg Jets,6,Jack St. Ivany,D
+Winnipeg Jets,13,Gabriel Vilardi,C
